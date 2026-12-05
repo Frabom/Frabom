@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:f97316&height=180&section=header&text=Francesco%20Di%20Bella&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Full%20stack%20developer%20%C2%B7%20DFN%20Development&descSize=16&descAlignY=58" width="100%" />
+<img src="img/header.svg" width="100%" alt="Francesco Di Bella, full stack developer, DFN Development" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=800&lines=Costruisco+software+su+misura%2C+dall'idea+al+rilascio.;App+mobile%2C+web+app%2C+gestionali+e+AI.;Il+codice+%C3%A8+tuo.+Anche+il+server." alt="Typing SVG" /></a>
 
-<a href="https://dfndevelopment.it"><img src="https://img.shields.io/badge/dfndevelopment.it-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/francescodibella/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/dfndevelopment"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://comandaok.it"><img src="https://img.shields.io/badge/ComandaOk-f97316?style=for-the-badge&logo=react&logoColor=white" /></a>
+<a href="https://dfndevelopment.it"><img src="img/sito.svg" height="32" alt="dfndevelopment.it" /></a>
+<a href="https://www.linkedin.com/in/francescodibella/"><img src="img/linkedin.svg" height="32" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/dfndevelopment"><img src="img/instagram.svg" height="32" alt="Instagram" /></a>
+<a href="https://comandaok.it"><img src="img/comandaok.svg" height="32" alt="ComandaOk" /></a>
 
 </div>
 
@@ -102,6 +102,6 @@ const dfn = {
 **Hai un progetto da far partire?** Scrivimi su
 [dfndevelopment.it](https://dfndevelopment.it): rispondiamo entro 24 ore.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,100:0f172a&height=100&section=footer" width="100%" />
+<img src="img/footer.svg" width="100%" alt="" />
 
 </div>
