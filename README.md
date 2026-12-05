@@ -23,8 +23,7 @@ produzione.
 Prendiamo pochi progetti alla volta e li portiamo fino in fondo. Il codice,
 l'infrastruttura e i dati restano del cliente, perché un software che non puoi
 portarti via non è davvero tuo.
-
-Scrivo in Lua, JavaScript, PHP, C++ e Python, e ho fatto anche script per
+Scrivo in Lua, JavaScript, PHP, C++ e Python. Oggi lavoro soprattutto con TypeScript,
 server FiveM. Oggi lavoro soprattutto con TypeScript,
 React Native e Postgres, e i server me li gestisco da solo.
 
@@ -60,9 +59,6 @@ Riassunti e quiz dal materiale di studio.
 
 #### 📍 Pierre
 La mappa degli eventi. *Sta per arrivare.*
-
-#### 🚗 [df_nocardespawn](https://github.com/Frabom/df_nocardespawn)
-Su FiveM i veicoli non spariscono più. Script open source in Lua.
 
 </td>
 </tr>
