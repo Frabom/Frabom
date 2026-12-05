@@ -92,6 +92,10 @@ const dfn = {
 ### Numeri
 
 <p align="center">
+  <img src="img/commit.svg" width="100%" alt="1.369 commit in 17 repo privati su Gitea" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=Frabom&hide_border=true&theme=tokyonight&ring=f97316&fire=f97316&currStreakLabel=f97316" />
 </p>
 
