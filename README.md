@@ -94,12 +94,7 @@ const dfn = {
 ### Numeri
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Frabom&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&title_color=f97316&icon_color=f97316" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Frabom&hide_border=true&theme=tokyonight&ring=f97316&fire=f97316&currStreakLabel=f97316" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Frabom&hide_border=true&theme=tokyo-night&color=f97316&line=f97316&point=ffffff" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Frabom&hide_border=true&theme=tokyonight&ring=f97316&fire=f97316&currStreakLabel=f97316" />
 </p>
 
 ---
