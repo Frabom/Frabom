@@ -51,10 +51,10 @@ sola.
 </td>
 <td width="50%" valign="top">
 
-#### ✈️ Traivil
+#### ✈️ [Traivil](https://traivil.com)
 Pianificazione di viaggi.
 
-#### 📚 Groovo
+#### 📚 [Groovo](https://groovo.it)
 Riassunti e quiz dal materiale di studio.
 
 #### 📍 Pierre
