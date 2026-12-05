@@ -51,8 +51,10 @@ sola.
 </td>
 <td width="50%" valign="top">
 
-#### ✈️ [Traivil](https://traivil.com)
-Pianificazione di viaggi.
+#### ✈️ [Traivil](https://traivil.com) · la startup
+Gli dici dove vai e come ti piace viaggiare, e ti prepara il viaggio ora per
+ora: spostamenti, pasti, orari di apertura. Se qualcosa cambia mentre sei in
+giro, il piano si aggiorna da solo.
 
 #### 📚 [Groovo](https://groovo.it)
 Riassunti e quiz dal materiale di studio.
