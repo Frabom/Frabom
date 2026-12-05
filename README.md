@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/header.svg" width="100%" alt="Francesco Di Bella, Fullstack Engineer & Systems Developer, Co-Founder & CEO di DFN Development" />
+<img src="img/header.svg?v=2" width="100%" alt="Francesco Di Bella, Fullstack Engineer & Systems Developer, Co-Founder & CEO di DFN Development" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=800&lines=Software+su+misura%2C+dall'idea+alla+produzione.;App+mobile%2C+piattaforme+SaaS%2C+agenti+AI.;Codice%2C+infrastruttura+e+dati+restano+al+cliente." alt="Software su misura, dall'idea alla produzione" /></a>
 
