@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:f97316&height=180&section=header&text=Francesco%20Di%20Bella&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Full%20stack%20developer%20%C2%B7%20DFN%20Development&descSize=16&descAlignY=58" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F97316&center=true&vCenter=true&width=620&lines=Costruisco+software+su+misura%2C+dall'idea+al+rilascio.;App+mobile%2C+web+app%2C+gestionali+e+AI.;Il+codice+%C3%A8+tuo.+Anche+il+server." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=800&lines=Costruisco+software+su+misura%2C+dall'idea+al+rilascio.;App+mobile%2C+web+app%2C+gestionali+e+AI.;Il+codice+%C3%A8+tuo.+Anche+il+server." alt="Typing SVG" /></a>
 
 <a href="https://dfndevelopment.it"><img src="https://img.shields.io/badge/dfndevelopment.it-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/francescodibella/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -23,8 +23,8 @@ produzione.
 Prendiamo pochi progetti alla volta e li portiamo fino in fondo. Il codice,
 l'infrastruttura e i dati restano del cliente, perché un software che non puoi
 portarti via non è davvero tuo.
+
 Scrivo in Lua, JavaScript, PHP, C++ e Python. Oggi lavoro soprattutto con TypeScript,
-server FiveM. Oggi lavoro soprattutto con TypeScript,
 React Native e Postgres, e i server me li gestisco da solo.
 
 ### Cosa sto costruendo
