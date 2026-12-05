@@ -4,5 +4,5 @@
   </defs>
   <path fill="url(#g)" d="M0 0H1200V200C1050 250 900 160 750 190S450 260 300 220 100 190 0 215Z"/>
   <text x="600" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#fff">Francesco Di Bella</text>
-  <text x="600" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#fff" fill-opacity=".85">Full stack developer · DFN Development</text>
+  <text x="600" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#fff" fill-opacity=".85">Fullstack Engineer &amp; Systems Developer · Co-Founder &amp; CEO, DFN Development</text>
 </svg>
